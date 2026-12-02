@@ -280,6 +280,7 @@ nav {
     nav, footer {
         flex-direction: column;
     }
+    
     nav a {
         display: block;
         padding: 15px;
