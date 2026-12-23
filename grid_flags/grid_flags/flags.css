@@ -1,0 +1,104 @@
+#denmark {
+    width: 300px;
+    height: 200px;
+    background-color: white;
+    position: relative;
+}
+
+#dred1 {
+    position: absolute;
+    background-color: red;
+    width: 80px;
+    height: 80px;
+}
+
+#dred2 {
+    position: absolute;
+    background-color: red;
+    width: 195px;
+    height: 80px;
+    left: 100px;
+}
+
+#dred3 {
+    position: absolute;
+    background-color: red;
+    width: 80px;
+    height: 80px;
+    top: 120px;
+}
+#dred4 {
+    position: absolute;
+    background-color: red;
+    width: 195px;
+    height: 80px;
+    left: 100px;
+    top: 120px;
+}
+#finland {
+    width: 300px;
+    height: 200px;
+    background-color: blue;
+    position: relative;
+}
+
+#fwhite1 {
+    position: absolute;
+    background-color: white;
+    width: 80px;
+    height: 80px;
+}
+
+#fwhite2 {
+    position: absolute;
+    background-color: white;
+    width: 195px;
+    height: 80px;
+    left: 100px;
+}
+#fwhite3 {
+    position: absolute;
+    background-color: white;
+    width: 80px;
+    height: 80px;
+    top: 120px;
+}
+#fwhite4 {
+    position: absolute;
+    background-color: white;
+    width: 195px;
+    height: 80px;
+    left: 100px;
+    top: 120px;
+}
+
+#benin {
+    width: 300px;
+    height: 200px;
+    background-color: green;
+    position: relative;
+}
+
+#byellow {
+    position: absolute;
+    background-color: yellow;
+    width: 200px;
+    height: 100px;
+    left: 100px;
+    top: 0px;
+}
+#bred {
+    position: absolute;
+    background-color: red;
+    width: 200px;
+    height: 100px;
+    left: 100px;
+    top: 100px;
+}
+
+#bgreen {
+    position: absolute;
+    background-color: green;
+    width: 100px;
+    height: 200px;
+}
